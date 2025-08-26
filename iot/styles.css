@@ -1,0 +1,65 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 24px; 
+  background: #f4f6f9; 
+  color: #333; 
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+button { 
+  padding: 12px 22px; 
+  margin: 8px; 
+  font-size: 16px; 
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Botão Conectar */
+#btnConnect {
+  background: #1976D2; 
+  color: white;
+}
+
+/* Botão Desconectar */
+#btnDisconnect {
+  background: #9E9E9E; 
+  color: white;
+}
+
+/* Botão Ligar */
+#btnOn {
+  background: #4CAF50; 
+  color: white;
+}
+
+/* Botão Desligar */
+#btnOff {
+  background: #E53935; 
+  color: white;
+}
+
+/* Botão Piscar */
+#btnBlink {
+  background: #FF9800; 
+  color: white;
+}
+
+#status { 
+  margin-top: 20px; 
+  font-weight: bold; 
+  font-size: 18px;
+  color: #555; 
+}
